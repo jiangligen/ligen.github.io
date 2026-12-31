@@ -200,7 +200,7 @@ body {
   border-bottom-color: #f6f6f6;
   border-bottom-width: 0.5px;
   height: 60px;
-  padding: 12px 20px;
+  padding: 12px 40px;
   background: #fefefe;
   -ms-flex-direction: row;
       flex-direction: row;
@@ -209,19 +209,15 @@ body {
   -ms-flex-pack: justify;
       justify-content: space-between;
   overflow-y: visible;
-  max-width: 1000px;
+  max-width: 880px;
   margin-left: auto;
   margin-right: auto;
 }
 @media screen and (max-width: 615px) {
   .nav-container .home-menu {
+    padding: 12px 20px;
     -ms-flex-pack: center;
         justify-content: center;
-  }
-}
-@media screen and (min-width: 1280px) {
-  .nav-container .home-menu {
-    max-width: 880px;
   }
 }
 .nav-container .home-menu .pure-menu-heading {
@@ -233,6 +229,7 @@ body {
       align-items: center;
   -ms-flex-pack: center;
       justify-content: center;
+  padding-left: 0;
 }
 @media screen and (max-width: 615px) {
   .nav-container .home-menu .pure-menu-heading {
@@ -250,7 +247,7 @@ body {
 }
 .nav-container .home-menu .pure-menu-heading .title {
   color: #202020;
-  margin-left: 10px;
+  margin-left: 0;
   display: inline-block;
   vertical-align: middle;
   font-family: 'Montserrat', sans-serif;
@@ -300,18 +297,18 @@ body {
 .container {
   padding-top: 60px;
   margin: 0 auto;
-  max-width: 1000px;
+  max-width: 880px;
   min-height: calc(100vh - 120px);
   width: 100%;
-}
-@media screen and (min-width: 1280px) {
-  .container {
-    max-width: 880px;
-  }
 }
 .recent-posts {
   margin: 0 auto;
   max-width: 800px;
+}
+@media screen and (max-width: 880px) and (min-width: 577px) {
+  .recent-posts {
+    padding: 0 40px;
+  }
 }
 @media (max-width: 576px) {
   .recent-posts {
