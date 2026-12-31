@@ -264,8 +264,8 @@ body {
   margin-left: 0;
   display: inline-block;
   vertical-align: middle;
-  font-family: 'Source Sans Pro', Helvetica, sans-serif;
-  font-weight: 400;
+  font-family: -apple-system, BlinkMacSystemFont, 'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 600;
   font-size: 22px;
   line-height: 40px;
   letter-spacing: 0.04em;
@@ -273,11 +273,11 @@ body {
 }
 .nav-container .home-menu .pure-menu-heading .title .title-primary {
   color: #181818;
-  font-weight: 700;
+  font-weight: 800;
 }
 .nav-container .home-menu .pure-menu-heading .title .title-secondary {
   color: #777777;
-  font-weight: 400;
+  font-weight: 600;
 }
 .nav-container .home-menu .pure-menu-list {
   display: -ms-flexbox;
