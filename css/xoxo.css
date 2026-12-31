@@ -637,15 +637,8 @@ body {
 #post .post-content > p:has(> img:only-child) {
   text-indent: 0;
 }
-.giscus {
-  max-width: 880px;
+.giscus-wrapper {
   margin: 0 auto;
-  padding: 10px 50px;
-}
-@media screen and (max-width: 576px) {
-  .giscus {
-    padding: 10px 16px;
-  }
 }
 .page {
   max-width: 880px;
