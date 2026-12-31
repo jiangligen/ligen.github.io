@@ -1,3 +1,17 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/source-sans-3-v19-latin-300.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/source-sans-3-v19-latin-regular.woff2') format('woff2');
+}
 .text-center {
   text-align: center !important;
 }
@@ -250,19 +264,20 @@ body {
   margin-left: 0;
   display: inline-block;
   vertical-align: middle;
-  font-family: 'Syne', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-weight: 800;
-  font-size: 24px;
+  font-family: 'Source Sans Pro', Helvetica, sans-serif;
+  font-weight: 300;
+  font-size: 20px;
   line-height: 40px;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 .nav-container .home-menu .pure-menu-heading .title .title-primary {
   color: #181818;
-  font-weight: 800;
+  font-weight: 400;
 }
 .nav-container .home-menu .pure-menu-heading .title .title-secondary {
   color: #888888;
-  font-weight: 500;
+  font-weight: 300;
 }
 .nav-container .home-menu .pure-menu-list {
   display: -ms-flexbox;
