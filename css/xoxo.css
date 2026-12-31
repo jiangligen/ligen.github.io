@@ -250,8 +250,8 @@ body {
   margin-left: 0;
   display: inline-block;
   vertical-align: middle;
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 900;
   font-size: 24px;
   line-height: 40px;
 }
