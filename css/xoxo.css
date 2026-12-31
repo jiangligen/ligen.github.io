@@ -265,19 +265,19 @@ body {
   display: inline-block;
   vertical-align: middle;
   font-family: 'Source Sans Pro', Helvetica, sans-serif;
-  font-weight: 300;
-  font-size: 20px;
+  font-weight: 400;
+  font-size: 22px;
   line-height: 40px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 .nav-container .home-menu .pure-menu-heading .title .title-primary {
   color: #181818;
-  font-weight: 400;
+  font-weight: 700;
 }
 .nav-container .home-menu .pure-menu-heading .title .title-secondary {
-  color: #888888;
-  font-weight: 300;
+  color: #777777;
+  font-weight: 400;
 }
 .nav-container .home-menu .pure-menu-list {
   display: -ms-flexbox;
