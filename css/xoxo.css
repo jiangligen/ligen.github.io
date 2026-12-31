@@ -277,6 +277,7 @@ body {
 .nav-container .home-menu .pure-menu-list .pure-menu-link {
   padding: 4px 15px;
   color: inherit;
+  font-weight: 600;
 }
 /*
 .nav-container .home-menu .pure-menu-list .pure-menu-link:after {
