@@ -50,7 +50,7 @@ h5,
 h6 {
   margin: 0.5rem 0;
   line-height: 1.5rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 b,
 optgroup,
@@ -179,7 +179,7 @@ footer .bottom-item:hover {
 html,
 body {
   font-size: 16px;
-  font-weight: 300;
+  font-weight: 400;
 }
 body {
   color: #202020;
@@ -341,7 +341,7 @@ body {
 }
 .recent-posts .recent-post-item .title h2 {
   font-size: 1.2rem;
-  font-weight: normal;
+  font-weight: 500;
 }
 @media screen and (max-width: 576px) {
   .recent-posts .recent-post-item .title h2 {
@@ -853,7 +853,7 @@ body {
   font-family: 'Montserrat', sans-serif;
   text-transform: uppercase;
   font-size: 1.0rem;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 2px;
 }
 .archives .archive a:hover {
