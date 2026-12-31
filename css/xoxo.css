@@ -246,14 +246,23 @@ body {
   vertical-align: middle;
 }
 .nav-container .home-menu .pure-menu-heading .title {
-  color: #202020;
+  color: #181818;
   margin-left: 0;
   display: inline-block;
   vertical-align: middle;
-  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-weight: 900;
+  font-family: 'Syne', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 800;
   font-size: 24px;
   line-height: 40px;
+  letter-spacing: -0.02em;
+}
+.nav-container .home-menu .pure-menu-heading .title .title-primary {
+  color: #181818;
+  font-weight: 800;
+}
+.nav-container .home-menu .pure-menu-heading .title .title-secondary {
+  color: #888888;
+  font-weight: 500;
 }
 .nav-container .home-menu .pure-menu-list {
   display: -ms-flexbox;
