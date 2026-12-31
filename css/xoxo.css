@@ -277,7 +277,6 @@ body {
 .nav-container .home-menu .pure-menu-list .pure-menu-link {
   padding: 4px 15px;
   color: inherit;
-  font-weight: 600;
 }
 /*
 .nav-container .home-menu .pure-menu-list .pure-menu-link:after {
@@ -341,7 +340,7 @@ body {
   font-size: 12px;
 }
 .recent-posts .recent-post-item .title h2 {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   font-weight: normal;
 }
 @media screen and (max-width: 576px) {
@@ -492,6 +491,7 @@ body {
   margin: 10px 0 30px;
 }
 .post .post-header .title {
+  font-size: 1.35rem;
   margin-bottom: 1rem;
   line-height: 2rem;
 }
