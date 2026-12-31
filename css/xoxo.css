@@ -750,13 +750,14 @@ body {
   margin-left: 20px;
   display: inline-block;
 }
-.post-nav .post-nav-prev {
+.post-nav .post-nav-next {
   text-align: right;
 }
-.post-nav .post-nav-prev a {
+.post-nav .post-nav-next a {
+  margin-left: 0;
   margin-right: 20px;
 }
-.post-nav .post-nav-prev span {
+.post-nav .post-nav-next span {
   right: 0;
 }
 @media screen and (max-width: 576px) {
