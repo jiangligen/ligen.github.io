@@ -491,9 +491,14 @@ body {
   margin: 10px 0 30px;
 }
 .post .post-header .title {
-  font-size: 1.35rem;
+  font-size: 1.1rem;
   margin-bottom: 1rem;
   line-height: 2rem;
+}
+@media screen and (max-width: 576px) {
+  .post .post-header .title {
+    font-size: 1rem;
+  }
 }
 .post .post-header .time {
   color: #999;
